@@ -1,5 +1,7 @@
 # Accuracy Claim Kit
 
+**[Try it in your browser →](https://honestykits.com/#accuracy-claim-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+
 Does this accuracy or error-rate number have the evidence to carry it? You give the kit the counts behind a published figure, who labeled the items and how they were chosen. It says whether those counts can carry the figure, and writes a cautious statement the evidence supports, as plain text you can publish instead.
 
 It is for people who publish a figure from their own evaluation: an AI-eval author, a team with a model or detector in production, a maintainer writing a benchmark README or a methodology page. The kit returns `refused` if required details are missing, such as who labeled the items, how they were chosen or what was measured. That verdict tells you what is missing.
